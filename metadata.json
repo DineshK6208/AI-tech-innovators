@@ -1,0 +1,7 @@
+{
+  "name": "AI-Tech Innovators: Low-Code Insights",
+  "description": "An AI-powered dashboard demonstrating low-code solutions for business intelligence, including a real-time dashboard, an insight chatbot, natural query analytics, predictive analysis, and an automated report generator.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
